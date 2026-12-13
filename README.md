@@ -12,3 +12,7 @@ Proyecto integrador de procesamiento digital de señales (ESCOM-IPN).
 | 06-filtro-digital | Filtro IIR pasa-bajas equivalente (bilineal) | filtro_digital.ipynb |
 
 Todos los notebooks implementan FFT, Goertzel y demás algoritmos desde cero, sin `scipy.signal` ni `numpy.fft`.
+
+## Reporte
+
+[Reporte_Proyecto_Integrador.pdf](Reporte_Proyecto_Integrador.pdf): portada, índice, introducción, objetivos, desarrollo de los seis problemas con código y ecuaciones, conclusiones y referencias.
